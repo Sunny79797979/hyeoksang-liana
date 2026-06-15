@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Hyeoksang & Liana · 14.07.2026</title>
+
+<!-- ============================================================= -->
+<!--  미리보기(WhatsApp/Viber/Telegram/카톡)에 뜨는 정보             -->
+<!--  ※ og:image 는 호스팅 후 "전체 주소"로 바꿔야 사진이 뜹니다.     -->
+<!--    예) https://내사이트주소/images/photo1.jpg                  -->
+<!-- ============================================================= -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Hyeoksang & Liana — Engagement / Նշանադրություն" />
+<meta property="og:description" content="14 July 2026 · 17:00 · NS Restaurant, Yerevan" />
+<meta property="og:image" content="images/photo1.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#1F5C4D" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Serif+Armenian:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500&family=Noto+Sans+Armenian:wght@400;500&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================================
+   ★ 색·폰트만 바꾸고 싶으면 여기 변수만 수정하세요 ★
+   ========================================================================= */
+:root{
+  --ivory:#FBF8F2;     /* 배경 (아이보리) */
+  --ink:#2E2A26;       /* 본문 글자 */
+  --muted:#8a8276;     /* 흐린 글자 */
+  --teal:#1F5C4D;      /* 청록 포인트 */
+  --terra:#C46A3A;     /* 살구/테라코타 포인트 (&, 강조) */
+  --gold:#BC9A5B;      /* 골드 (선·문양) */
+  --line:#E7DFD0;      /* 옅은 구분선 */
+  --serif:'Cormorant Garamond','Noto Serif Armenian','Noto Serif KR',Georgia,serif;
+  --sans:'Noto Sans Armenian','Noto Sans KR',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);          /* 양옆 여백(데스크톱) 색 */
+  color:var(--ink);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+/* 모바일 청첩장이라 가운데 480px 카드로 고정 */
+.page{max-width:480px;margin:0 auto;background:var(--ivory);min-height:100svh;overflow:hidden;position:relative}
+
+/* ── 언어 전환 칩 ── */
+.lang{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:5px;
+  background:rgba(255,255,255,.78);backdrop-filter:blur(8px);padding:5px;border-radius:999px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.lang button{font-family:var(--sans);font-size:11px;font-weight:500;border:0;background:transparent;color:var(--muted);
+  padding:5px 11px;border-radius:999px;cursor:pointer;letter-spacing:.02em;transition:.2s}
+.lang button.on{background:var(--teal);color:#F3E7C9}
+
+/* ── 히어로(사진) ── */
+.hero{position:relative;height:100svh;min-height:560px;display:flex;flex-direction:column;
+  align-items:center;justify-content:flex-end;text-align:center;background:#D8CFC0;overflow:hidden}
+.hero .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  color:#8a8073;font-size:12px;letter-spacing:.25em;font-family:var(--sans)}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.4s ease}
+.slide.show{opacity:1}
+.hero .scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(36,30,24,.55) 0%,rgba(36,30,24,.12) 38%,rgba(36,30,24,.18) 100%)}
+.hero .inner{position:relative;padding:0 24px 54px;color:#fdfbf6}
+.klabel{font-family:var(--sans);font-size:11px;letter-spacing:.36em;color:#F0D89B;margin-bottom:16px}
+.names{font-family:var(--serif);font-weight:400;line-height:1.18;font-size:clamp(40px,13vw,58px);text-shadow:0 1px 18px rgba(0,0,0,.3)}
+.amp{display:block;font-size:.5em;color:#F0C99A;margin:2px 0}
+.hero .hdate{font-family:var(--sans);font-size:13px;letter-spacing:.16em;margin-top:18px;color:#f3ece0}
+.scrolldown{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#fdfbf6;opacity:.8;font-size:20px;animation:bob 2s infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+
+/* ── 공통 섹션 ── */
+section{padding:54px 30px;text-align:center}
+.orn{margin:0 auto 26px}
+.sec-label{font-family:var(--sans);font-size:11px;letter-spacing:.34em;color:var(--gold);margin-bottom:22px}
+.greet{font-family:var(--serif);font-size:21px;line-height:1.95;color:var(--ink);font-weight:400}
+.greet.ko{font-size:17px;line-height:2.1}
+.rule{width:40px;height:1px;background:var(--gold);margin:34px auto}
+
+/* ── 카운트다운 ── */
+.cd{display:flex;justify-content:center;gap:10px}
+.cd .cell{min-width:62px}
+.cd .num{font-family:var(--serif);font-size:38px;font-weight:500;color:var(--teal);line-height:1}
+.cd .lab{font-family:var(--sans);font-size:10px;letter-spacing:.12em;color:var(--muted);margin-top:8px;text-transform:uppercase}
+.cd .sep{font-family:var(--serif);font-size:30px;color:var(--gold);align-self:flex-start;margin-top:2px}
+
+/* ── 정보 카드 ── */
+.detail .row{padding:16px 0;border-top:1px solid var(--line)}
+.detail .row:last-child{border-bottom:1px solid var(--line)}
+.detail .rk{font-family:var(--sans);font-size:11px;letter-spacing:.16em;color:var(--gold);margin-bottom:5px}
+.detail .rv{font-family:var(--serif);font-size:20px;color:var(--ink)}
+.detail .rv small{font-family:var(--sans);font-size:12px;color:var(--muted);display:block;margin-top:3px;letter-spacing:.04em}
+
+/* ── 버튼 ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);
+  font-size:13px;font-weight:500;letter-spacing:.04em;padding:13px 20px;border-radius:12px;cursor:pointer;
+  border:1px solid var(--teal);background:transparent;color:var(--teal);text-decoration:none;transition:.2s;width:100%}
+.btn:active{transform:scale(.98)}
+.btn.fill{background:var(--teal);color:#F3E7C9;border-color:var(--teal)}
+.btn.gold{border-color:var(--gold);color:var(--gold)}
+.btnrow{display:flex;gap:10px;margin-top:14px}
+.map-embed{width:100%;height:200px;border:0;border-radius:14px;margin-top:6px;filter:saturate(.92)}
+
+/* ── 갤러리 ── */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gallery .g{aspect-ratio:3/4;background:#D8CFC0 center/cover;border-radius:10px}
+
+/* ── 공유 ── */
+.qr{width:148px;height:148px;margin:8px auto 0;background:#fff;padding:10px;border-radius:14px;border:1px solid var(--line)}
+.qr img,.qr canvas{width:100%!important;height:100%!important}
+.copied{font-family:var(--sans);font-size:12px;color:var(--teal);height:16px;margin-top:10px}
+
+/* ── 푸터 ── */
+footer{padding:50px 30px 60px;text-align:center;background:var(--teal);color:#F3E7C9}
+footer .fn{font-family:var(--serif);font-size:26px;margin:14px 0 10px}
+footer .fc{font-family:var(--sans);font-size:12px;letter-spacing:.14em;color:#cde0d6;opacity:.9}
+
+/* ── 음악 토글(떠있는 버튼) ── */
+.music{position:fixed;right:max(16px,calc(50% - 224px));bottom:18px;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--gold);background:rgba(251,248,242,.92);color:var(--gold);font-size:17px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 3px 14px rgba(0,0,0,.14)}
+.music.spin i{display:inline-block;animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="page" id="page">
+
+  <!-- 언어 전환 -->
+  <nav class="lang" aria-label="language">
+    <button data-lang="hy">ՀԱՅ</button>
+    <button data-lang="ko">한국어</button>
+    <button data-lang="en">EN</button>
+  </nav>
+
+  <!-- 히어로 -->
+  <header class="hero">
+    <div class="ph" id="photoHint">ՁԵՐ ԼՈՒՍԱՆԿԱՐԸ · 사진 · PHOTO</div>
+    <div id="slides"></div>
+    <div class="scrim"></div>
+    <div class="inner reveal in">
+      <div class="klabel" data-t="engagement"></div>
+      <div class="names"><span id="gName"></span><span class="amp">&amp;</span><span id="bName"></span></div>
+      <div class="hdate" data-t="heroDate"></div>
+    </div>
+    <div class="scrolldown" aria-hidden="true"><i style="font-style:normal">⌄</i></div>
+  </header>
+
+  <!-- 인사말 -->
+  <section class="reveal">
+    <svg class="orn" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><g transform="translate(22,22)" fill="none" stroke="var(--gold)" stroke-width="1.3" stroke-linecap="round"><circle r="4" stroke-width="1"/><path d="M0 -6 q8 -1.5 6.5 -12 q-10.5 1.5 -6.5 12z"/><path d="M0 -6 q8 -1.5 6.5 -12 q-10.5 1.5 -6.5 12z" transform="rotate(90)"/><path d="M0 -6 q8 -1.5 6.5 -12 q-10.5 1.5 -6.5 12z" transform="rotate(180)"/><path d="M0 -6 q8 -1.5 6.5 -12 q-10.5 1.5 -6.5 12z" transform="rotate(270)"/></g></svg>
+    <p class="greet" id="greet" data-t="greeting"></p>
+    <div class="rule"></div>
+    <p style="font-family:var(--serif);font-size:18px;color:var(--terra)" id="coupleFull"></p>
+  </section>
+
+  <!-- 카운트다운 -->
+  <section class="reveal" style="padding-top:8px">
+    <div class="sec-label" data-t="countdownLabel"></div>
+    <div class="cd" id="cd">
+      <div class="cell"><div class="num" id="cdD">0</div><div class="lab" data-t="cd_d"></div></div>
+      <div class="sep">:</div>
+      <div class="cell"><div class="num" id="cdH">0</div><div class="lab" data-t="cd_h"></div></div>
+      <div class="sep">:</div>
+      <div class="cell"><div class="num" id="cdM">0</div><div class="lab" data-t="cd_m"></div></div>
+      <div class="sep">:</div>
+      <div class="cell"><div class="num" id="cdS">0</div><div class="lab" data-t="cd_s"></div></div>
+    </div>
+    <p id="cdDone" style="display:none;font-family:var(--serif);font-size:22px;color:var(--terra);margin-top:6px" data-t="cd_today"></p>
+  </section>
+
+  <!-- 정보 -->
+  <section class="detail reveal">
+    <div class="sec-label" data-t="detailsLabel"></div>
+    <div class="row"><div class="rk" data-t="k_when"></div><div class="rv" data-t="v_when"></div></div>
+    <div class="row"><div class="rk" data-t="k_where"></div><div class="rv">NS Restaurant<small data-t="v_city"></small></div></div>
+  </section>
+
+  <!-- 지도 + 길찾기 -->
+  <section class="reveal" style="padding-top:8px">
+    <iframe class="map-embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://yandex.com/map-widget/v1/?ll=44.323186%2C40.622239&z=15&pt=44.323186,40.622239,pm2rdm"
+      title="map"></iframe>
+    <div class="btnrow">
+      <a class="btn fill" id="dirBtn" target="_blank" rel="noopener" data-t="directions"></a>
+    </div>
+    <div class="btnrow">
+      <button class="btn" id="calBtn" data-t="addCal"></button>
+    </div>
+  </section>
+
+  <!-- 갤러리 -->
+  <section class="reveal" id="gallerySec" style="padding-top:8px;display:none">
+    <div class="sec-label" data-t="galleryLabel"></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- 공유 -->
+  <section class="reveal">
+    <div class="sec-label" data-t="shareLabel"></div>
+    <div class="btnrow">
+      <button class="btn" id="shareBtn" data-t="shareBtn"></button>
+      <button class="btn gold" id="copyBtn" data-t="copyBtn"></button>
+    </div>
+    <div class="qr" id="qr"></div>
+    <div class="copied" id="copied"></div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="reveal">
+    <svg width="40" height="16" viewBox="0 0 40 16" aria-hidden="true"><path d="M3 8h11M26 8h11M20 3v10M16 8h8" stroke="#D9B66A" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg>
+    <div class="fn" id="coupleFull2"></div>
+    <div class="fc" data-t="closing"></div>
+  </footer>
+
+  <!-- 배경음악 -->
+  <button class="music" id="musicBtn" aria-label="music"><i style="font-style:normal">♪</i></button>
+  <audio id="audio" loop preload="none"></audio>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* =========================================================================
+   ★★★ 여기(CONFIG)만 고치면 됩니다 — 코딩 몰라도 OK ★★★
+   - 사진: images 폴더에 넣고 파일이름을 photos 목록에 추가/교체
+   - 음악: assets 폴더에 mp3 넣고 music.url 경로 적기 (없으면 빈 '' )
+   - 문구는 아래 I18N 에서 언어별로 수정
+   ========================================================================= */
+const CONFIG = {
+  defaultLang: 'hy',                         // 자동 판별 안 될 때 기본 언어 (hy/ko/en)
+  event: {
+    iso: '2026-07-14T17:00:00+04:00',        // 예레반 시간 (UTC+4) — 카운트다운/캘린더 기준
+    durationHours: 3,                        // 캘린더 일정 길이
+    mapUrl: 'https://yandex.com/maps/org/ns_restaurants/225111986962/?ll=44.323186%2C40.622239&z=9',
+  },
+  // 이름 (언어별). full = 정보칸/푸터에 쓰는 풀네임
+  names: {
+    groom: { hy:'Հյոկսանգ', ko:'선혁상', en:'Hyeoksang' },
+    bride: { hy:'Լիանա',    ko:'리아나', en:'Liana' },
+    full:  { hy:'Հյոկսանգ Սոն & Լիանա Դավթյան',
+             ko:'선혁상 · 리아나 다브티안',
+             en:'Hyeoksang Sun & Liana Davtyan' },
+  },
+  // 사진: 파일을 images/ 에 넣고 이름만 적으면 됩니다. 슬라이드로 자동 전환.
+  photos: [
+    'images/photo1.jpg',
+    'images/photo2.jpg',
+    'images/photo3.jpg',
+  ],
+  // 갤러리(여러 장 그리드). 비워두면 갤러리 섹션 숨김.
+  gallery: [],
+  music: { url:'assets/music.mp3', autostart:true },  // 음악 없으면 url:'' 로
+};
+
+/* ── 언어별 문구 (자유롭게 수정) ───────────────────────────────────────── */
+const I18N = {
+  hy: {
+    htmlLang:'hy',
+    engagement:'ՆՇԱՆԱԴՐՈՒԹՅՈՒՆ',
+    heroDate:'14 ՀՈՒԼԻՍԻ 2026',
+    greeting:'Մեծ ուրախությամբ հրավիրում ենք Ձեզ\nմեր նշանադրության հանդիսությանը։\nՁեր ներկայությունը մեզ համար\nամենաթանկ նվերն է։',
+    countdownLabel:'ՄՆԱՑԵԼ Է',
+    cd_d:'օր', cd_h:'ժամ', cd_m:'րոպե', cd_s:'վրկ', cd_today:'Այսօր է',
+    detailsLabel:'ՄԱՆՐԱՄԱՍՆԵՐ',
+    k_when:'ԵՐԲ', v_when:'14 հուլիսի 2026, երեքշաբթի · ժ. 17:00',
+    k_where:'ՈՐՏԵՂ', v_city:'Երևան',
+    directions:'Ինչպես հասնել',
+    addCal:'Ավելացնել օրացույցում',
+    galleryLabel:'ՊԱՀԵՐ',
+    shareLabel:'ԿԻՍՎԵԼ',
+    shareBtn:'Կիսվել հրավերով', copyBtn:'Պատճենել հղումը', copied:'Պատճենվեց ✓',
+    shareText:'Հյոկսանգ & Լիանա — Նշանադրություն · 14.07.2026',
+    closing:'ՍԻՐՈՎ ՍՊԱՍՈՒՄ ԵՆՔ ՁԵԶ',
+  },
+  ko: {
+    htmlLang:'ko',
+    engagement:'결혼식',
+    heroDate:'2026 · 07 · 14',
+    greeting:'두 사람이 사랑으로 만나\n한 길을 걷기로 약속했습니다.\n귀한 걸음으로 오시어\n축복해 주시면 감사하겠습니다.',
+    countdownLabel:'남은 시간',
+    cd_d:'일', cd_h:'시', cd_m:'분', cd_s:'초', cd_today:'오늘입니다',
+    detailsLabel:'안내',
+    k_when:'일시', v_when:'2026년 7월 14일 화요일 · 오후 5시',
+    k_where:'장소', v_city:'아르메니아 예레반',
+    directions:'오시는 길',
+    addCal:'캘린더에 추가',
+    galleryLabel:'우리의 순간',
+    shareLabel:'공유하기',
+    shareBtn:'청첩장 공유', copyBtn:'링크 복사', copied:'복사됐어요 ✓',
+    shareText:'선혁상 & 리아나 결혼식 · 2026.07.14',
+    closing:'기쁜 마음으로 기다리겠습니다',
+  },
+  en: {
+    htmlLang:'en',
+    engagement:'ENGAGEMENT',
+    heroDate:'14 JULY 2026',
+    greeting:'With great joy,\nwe invite you to celebrate\nour engagement.\nYour presence is the\ngreatest gift of all.',
+    countdownLabel:'COUNTING DOWN',
+    cd_d:'days', cd_h:'hrs', cd_m:'min', cd_s:'sec', cd_today:'It’s today',
+    detailsLabel:'DETAILS',
+    k_when:'WHEN', v_when:'Tuesday, 14 July 2026 · 5:00 PM',
+    k_where:'WHERE', v_city:'Yerevan, Armenia',
+    directions:'Get directions',
+    addCal:'Add to calendar',
+    galleryLabel:'OUR MOMENTS',
+    shareLabel:'SHARE',
+    shareBtn:'Share invitation', copyBtn:'Copy link', copied:'Copied ✓',
+    shareText:'Hyeoksang & Liana — Engagement · 14 July 2026',
+    closing:'WE CAN’T WAIT TO CELEBRATE WITH YOU',
+  },
+};
+
+/* ── 언어 적용 ──────────────────────────────────────────────────────────── */
+let LANG = (function(){
+  const saved = localStorage.getItem('inviteLang');
+  if (saved && I18N[saved]) return saved;
+  const n = (navigator.language||'').toLowerCase();
+  if (n.startsWith('ko')) return 'ko';
+  if (n.startsWith('hy')) return 'hy';
+  if (n.startsWith('en')) return 'en';
+  return CONFIG.defaultLang;
+})();
+
+function applyLang(lang){
+  LANG = lang;
+  localStorage.setItem('inviteLang', lang);
+  const t = I18N[lang];
+  document.documentElement.lang = t.htmlLang;
+  document.querySelectorAll('[data-t]').forEach(el=>{
+    const key = el.getAttribute('data-t');
+    if (t[key] != null) el.textContent = t[key];
+  });
+  // 줄바꿈(\n) 살리기
+  const g = document.getElementById('greet');
+  g.innerHTML = t.greeting.replace(/\n/g,'<br>');
+  g.classList.toggle('ko', lang==='ko');
+  // 이름
+  document.getElementById('gName').textContent = CONFIG.names.groom[lang];
+  document.getElementById('bName').textContent = CONFIG.names.bride[lang];
+  document.getElementById('coupleFull').textContent = CONFIG.names.full[lang];
+  document.getElementById('coupleFull2').textContent = CONFIG.names.full[lang];
+  // 칩 활성표시
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on', b.dataset.lang===lang));
+}
+document.querySelectorAll('.lang button').forEach(b=>{
+  b.addEventListener('click',()=>applyLang(b.dataset.lang));
+});
+
+/* ── 사진 슬라이드 ─────────────────────────────────────────────────────── */
+(function(){
+  const wrap = document.getElementById('slides');
+  const hint = document.getElementById('photoHint');
+  let loaded = 0;
+  const slides = [];
+  CONFIG.photos.forEach((src,i)=>{
+    const probe = new Image();
+    probe.onload = ()=>{
+      const d = document.createElement('div');
+      d.className = 'slide'+(slides.length===0?' show':'');
+      d.style.backgroundImage = `url("${src}")`;
+      wrap.appendChild(d);
+      slides.push(d);
+      loaded++;
+      if (loaded) hint.style.display='none';
+    };
+    probe.src = src;
+  });
+  let idx = 0;
+  setInterval(()=>{
+    if (slides.length<2) return;
+    slides[idx].classList.remove('show');
+    idx = (idx+1)%slides.length;
+    slides[idx].classList.add('show');
+  }, 4500);
+})();
+
+/* ── 갤러리 ────────────────────────────────────────────────────────────── */
+(function(){
+  if (!CONFIG.gallery || !CONFIG.gallery.length) return;
+  document.getElementById('gallerySec').style.display='block';
+  const g = document.getElementById('gallery');
+  CONFIG.gallery.forEach(src=>{
+    const d = document.createElement('div');
+    d.className='g'; d.style.backgroundImage=`url("${src}")`;
+    g.appendChild(d);
+  });
+})();
+
+/* ── 카운트다운 ────────────────────────────────────────────────────────── */
+(function(){
+  const target = new Date(CONFIG.event.iso).getTime();
+  const D=document.getElementById('cdD'),H=document.getElementById('cdH'),
+        M=document.getElementById('cdM'),S=document.getElementById('cdS');
+  function tick(){
+    const diff = target - Date.now();
+    if (diff<=0){
+      document.getElementById('cd').style.display='none';
+      document.getElementById('cdDone').style.display='block';
+      return;
+    }
+    const s=Math.floor(diff/1000);
+    D.textContent=Math.floor(s/86400);
+    H.textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+    M.textContent=String(Math.floor(s%3600/60)).padStart(2,'0');
+    S.textContent=String(s%60).padStart(2,'0');
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* ── 길찾기 ───────────────────────────────────────────────────────────── */
+document.getElementById('dirBtn').href = CONFIG.event.mapUrl;
+
+/* ── 캘린더(.ics 다운로드) ─────────────────────────────────────────────── */
+document.getElementById('calBtn').addEventListener('click',()=>{
+  const start = new Date(CONFIG.event.iso);
+  const end = new Date(start.getTime()+CONFIG.event.durationHours*3600*1000);
+  const fmt = d=>d.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+  const t = I18N[LANG];
+  const ics = [
+    'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//invite//EN','BEGIN:VEVENT',
+    'UID:'+start.getTime()+'@invite',
+    'DTSTAMP:'+fmt(new Date()),
+    'DTSTART:'+fmt(start),'DTEND:'+fmt(end),
+    'SUMMARY:'+t.shareText,
+    'LOCATION:NS Restaurant\\, Yerevan',
+    'URL:'+CONFIG.event.mapUrl,
+    'END:VEVENT','END:VCALENDAR'
+  ].join('\r\n');
+  const blob = new Blob([ics],{type:'text/calendar'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'engagement.ics';
+  document.body.appendChild(a); a.click(); a.remove();
+});
+
+/* ── 공유 ─────────────────────────────────────────────────────────────── */
+document.getElementById('shareBtn').addEventListener('click',async()=>{
+  const t = I18N[LANG];
+  const data = {title:t.shareText, text:t.shareText, url:location.href};
+  if (navigator.share){ try{ await navigator.share(data); }catch(e){} }
+  else { copyLink(); }
+});
+function copyLink(){
+  navigator.clipboard?.writeText(location.href).then(()=>{
+    document.getElementById('copied').textContent = I18N[LANG].copied;
+    setTimeout(()=>document.getElementById('copied').textContent='',2200);
+  });
+}
+document.getElementById('copyBtn').addEventListener('click',copyLink);
+
+/* QR 코드 (현재 페이지 주소) */
+try{ new QRCode(document.getElementById('qr'),{text:location.href,width:128,height:128,
+  colorDark:'#1F5C4D',colorLight:'#ffffff'}); }catch(e){}
+
+/* ── 배경음악 ──────────────────────────────────────────────────────────── */
+(function(){
+  const btn=document.getElementById('musicBtn'), audio=document.getElementById('audio');
+  if(!CONFIG.music.url){ btn.style.display='none'; return; }
+  audio.src=CONFIG.music.url; audio.volume=0.5;
+  let playing=false;
+  function toggle(){
+    if(playing){ audio.pause(); btn.classList.remove('spin'); playing=false; }
+    else { audio.play().then(()=>{btn.classList.add('spin');playing=true;}).catch(()=>{}); }
+  }
+  btn.addEventListener('click',toggle);
+  // 모바일은 첫 터치 후에만 재생 허용 → 한 번 탭하면 자동 시작
+  if(CONFIG.music.autostart){
+    const once=()=>{ if(!playing) toggle(); window.removeEventListener('pointerdown',once); };
+    window.addEventListener('pointerdown',once,{once:true});
+  }
+})();
+
+/* ── 스크롤 등장 효과 ─────────────────────────────────────────────────── */
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); }),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* 시작 */
+applyLang(LANG);
+</script>
+</body>
+</html>
